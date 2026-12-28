@@ -11,7 +11,7 @@
     },
     {
       "file": "ads-3.json",
-      "rules": 15297
+      "rules": 17864
     },
     {
       "file": "trackers-1.json",
@@ -23,10 +23,10 @@
     },
     {
       "file": "trackers-3.json",
-      "rules": 8786
+      "rules": 8934
     }
   ],
-  "adsVersion": "202612211848",
-  "trackersVersion": "202612211848",
-  "version": "74c7c9f67b90"
+  "adsVersion": "202612281946",
+  "trackersVersion": "202612281946",
+  "version": "e34a478d9c6d"
 }
